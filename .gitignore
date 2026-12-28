@@ -1,0 +1,6 @@
+# Eval workspaces and generated outputs
+**/resume-job-matcher-workspace/
+**/outputs/
+*.docx
+*.pdf
+.DS_Store
