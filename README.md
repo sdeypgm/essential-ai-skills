@@ -1,6 +1,6 @@
 # Claude Skills
 
-Private repository for maintaining Claude skills.
+Public repository for maintaining essential AI  skills for a TPM.
 
 ## Skills
 
